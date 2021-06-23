@@ -1,3 +1,4 @@
 Welcome to the FlashFloppy wiki!
 
-[[Checking Out The Gotek Floppy Emulator - You Tube| https://www.youtube.com/watch?v=bWACVJAaKC0]]
+* [[How to create a bootable floppy disk|http://www2.southeastern.edu/Academics/Faculty/nadams/etec650/bootdisk.htm]]
+* [[Checking Out The Gotek Floppy Emulator - You Tube| https://www.youtube.com/watch?v=bWACVJAaKC0]]
