@@ -2,5 +2,5 @@ Welcome to the FlashFloppy wiki!
 
 * [[How to create a bootable floppy disk|http://www2.southeastern.edu/Academics/Faculty/nadams/etec650/bootdisk.htm]]
 * [[How to Use a Floppy Disk on Windows 10|https://windowsreport.com/windows-10-floppy-disk/]]
-* [[Checking Out The Gotek Floppy Emulator - You Tube| https://www.youtube.com/watch?v=bWACVJAaKC0]]
 * [[Jumpers! In an Adventure with Floppy Cables!|https://www.richardloxley.com/2017/04/14/retromatic-2000-update-8-jumpers-in-an-adventure-with-floppy-cables/]]
+* [[Checking Out The Gotek Floppy Emulator - You Tube| https://www.youtube.com/watch?v=bWACVJAaKC0]]
